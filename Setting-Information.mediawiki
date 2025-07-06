@@ -33,7 +33,7 @@ Arcane magic, in turn, is deeply tied to the natural world, as both a weapon of 
 
 Druidic magic is essentially a barter system, where rather than directing natural power, the druid serves and guides it.  Sometimes the druid will be asking favours, sometimes fulfilling them, but they are generally allies to natural powers.  Generally, druidism is a religion recognised by all, though for cultural and geographical reasons humans taking a mystical path follow the Seven.
 
-http://anemoi.crabdance.com/images/Elfmage.jpg
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Elfmage.jpg]]
 ==Minor Casters==
 Ranger and bard magic isn't really "natural", "arcane" or "divine" in the classic D&D sense - trying to categorise everything in that way doesn't really fit here. 
 * There is power all over the place - the elemental spirits represent knots of power that have become sentient, but there is power in the air, the grass, the water.
