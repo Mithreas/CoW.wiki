@@ -76,7 +76,7 @@ Some skills on Anemoi work differently and may also have additional functionalit
 |
 *Used to achieve better prices from merchants alongside appraise. Faction and race bonuses (25 each) are now added to your Persuade score, with the total bonus from reaction capped at 50 - so persuade can be used to get better prices from merchants that aren't already your friends.  Reaction currently effects max sale prices only (not the amount you buy or sell each item for). 
 *Increase the bounty reward from heads.
-*Determines the strength a [[ Magic_Systems | pact]] can be made by animists.
+*Determines the strength a [[ Magic Systems | pact]] can be made by animists.
 <!-- *Flirt: tease, flatter, charm, con, beg, influence, bribe // TBD FEATURES -->
 |-
 |<span id="pickpocket">Pick Pocket</span>
@@ -99,7 +99,7 @@ Some skills on Anemoi work differently and may also have additional functionalit
 |<span id="spellcraft">Spellcraft</span>
 |
 *When scrying, a scryer/seer's spellcraft is checked against the target's concentration.
-*Used in determining the strength of a spellcaster's bind when [[ Magic_Systems | binding a spirit]].
+*Used in determining the strength of a spellcaster's bind when [[ Magic Systems | binding a spirit]].
 |-
 |<span id="spot">Spot</span>
 <!-- (TODO) reference pickpocket -->
