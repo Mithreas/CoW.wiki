@@ -3,7 +3,7 @@ __NOTOC__
 {| style="width:100%; border-spacing:8px; margin:0px;" cellpadding="8"
 
 |-
-| style="width:100%; border:1px solid #cef2e0; vertical-align:top; font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 13px; line-height: 1.4;"  colspan="4"|
+| style="width:100%; border:1px solid #cef2e0; vertical-align:top; font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 9px; line-height: 1.4;"  colspan="4"|
 
 {{HeadingBlue|Welcome to Anemoi}}
 
