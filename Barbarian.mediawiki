@@ -1,4 +1,4 @@
-[[Category:Classes]]
+[[Category: Classes]]
 == Barbarian ==    
 ==== Available Paths: ====
 [[Kensai]], Tribesman  
