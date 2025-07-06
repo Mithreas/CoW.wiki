@@ -11,16 +11,16 @@ Some skills on Anemoi work differently and may also have additional functionalit
 |Characters with 80% or more of their levels as ranger levels can turn animals into henchmen, allowing them to use Animal Empathy on more than one animal at one time up to 2 henchmen.
 |-
 |<span id="appraise">Appraise</span>
-|Affects max buy price alongside [[ #persuade | persuade]]. <br>Max price is calculated with base 175 + 25 if same race + 25 if same faction + (appraise * 5), using the lower of the merchant's and the player's appraise.  Also used to affect individual buy and sell prices in a much more complicated and randomised manner. 
+|Affects max buy price alongside. <br>Max price is calculated with base 175 + 25 if same race + 25 if same faction + (appraise * 5), using the lower of the merchant's and the player's appraise.  Also used to affect individual buy and sell prices in a much more complicated and randomised manner. 
 |-
 |<span id="bluff">Bluff</span>
 <!-- (TODO) LINK TO COMMAND OR DISGUISE PAGE -->
-|Either bluff or [[ #perform | perform, ]] whichever is higher, is used when determining the effectiveness of a character's disguise when using ''-disguise.''
+|Either bluff or perform, whichever is higher, is used when determining the effectiveness of a character's disguise when using ''-disguise.''
 <!-- *Manipulate // TBD FEATURES -->
 |-
 |<span id="concentration">Concentration</span>
 |
-*Used to oppose a scrying attempt vs the scryer/seer's [[ #spellcraft | spellcraft ]].<br>
+*Used to oppose a scrying attempt vs the scryer/seer's spellcraft.<br>
 *Along with resisting taunts, also helps resists feints used by NPCs.
 |-
 |Craft Armor
@@ -55,7 +55,7 @@ Some skills on Anemoi work differently and may also have additional functionalit
 |<span id="lore">Lore</span>
 |
 *A factor in determining the effectiveness of ''-research''.
-*A factor along with [[ #search | search ]] in determining the effectiveness of [[Investigating]].
+*A factor along with search in determining the effectiveness of [[Investigating]].
 |-
 |Move Silently
 |  --
@@ -69,19 +69,19 @@ Some skills on Anemoi work differently and may also have additional functionalit
 |-
 |<span id="perform">Perform</span>
 <!-- (TODO) LINK TO COMMAND OR DISGUISE PAGE -->
-|Either [[ #bluff | bluff ]] or perform, whichever is higher, is used when determining the effectiveness or a character's disguise when using ''-disguise.''
+|Either bluff or perform, whichever is higher, is used when determining the effectiveness or a character's disguise when using ''-disguise.''
 <!-- *Social System? // TBD FEATURES -->
 |-
 |<span id="persuade">Persuade</span>
 |
-*Used to achieve better prices from merchants alongside [[ #appraise | appraise ]]. Faction and race bonuses (25 each) are now added to your Persuade score, with the total bonus from reaction capped at 50 - so persuade can be used to get better prices from merchants that aren't already your friends.  Reaction currently effects max sale prices only (not the amount you buy or sell each item for). 
+*Used to achieve better prices from merchants alongside appraise. Faction and race bonuses (25 each) are now added to your Persuade score, with the total bonus from reaction capped at 50 - so persuade can be used to get better prices from merchants that aren't already your friends.  Reaction currently effects max sale prices only (not the amount you buy or sell each item for). 
 *Increase the bounty reward from heads.
 *Determines the strength a [[ Magic_Systems | pact]] can be made by animists.
 <!-- *Flirt: tease, flatter, charm, con, beg, influence, bribe // TBD FEATURES -->
 |-
 |<span id="pickpocket">Pick Pocket</span>
 <!-- (TODO) Clarify pickpocket rule and reference to a more detailed pickpocket page. -->
-|Pickpocketing hostile mobs rewards experience and loot. A target's [[ #spot | spot ]] skill increases the pickpocket's chance of detection.<br>The maximum sized item a player can steal from another player is 1x2 or 2x1.
+|Pickpocketing hostile mobs rewards experience and loot. A target's spot skill increases the pickpocket's chance of detection.<br>The maximum sized item a player can steal from another player is 1x2 or 2x1.
 ''Note:'' Certain items like faction keys are not pickpocetable.
 |-
 |Ride
@@ -91,7 +91,7 @@ Some skills on Anemoi work differently and may also have additional functionalit
 <!-- (TODO) Reference investigate and confirm loot bonus -->
 |
 *Search adds a chance for additional loot (Search% chance of finding additional items). In a party, the largest Search bonus is used when looting.
-*A factor along with [[ #lore | lore ]] in determining the effectiveness of [[Investigating]].
+*A factor along with lore in determining the effectiveness of [[Investigating]].
 |-
 |Set Trap
 | --
