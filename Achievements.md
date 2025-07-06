@@ -2,4 +2,4 @@ Achievements are a system for recognising players who've reached certain milesto
 
 Achievements are shared across all your characters, tied to your player account.  They have no direct mechanical effect, but some character creation options are gated behind achievements, mainly to make sure you know what you're doing before you choose an option that's hard to play.
 
-[[Category:Unique Mechanics]]
+[[Category: Unique Mechanics]]
