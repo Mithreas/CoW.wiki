@@ -1,21 +1,21 @@
-http://anemoi.crabdance.com/images/Anemoi_0001a.jpg
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Anemoi_0001a.jpg]]
 
-http://anemoi.crabdance.com/images/Anemoi_0002a.jpg
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Anemoi_0002a.jpg]]
 
-http://anemoi.crabdance.com/images/CircleOfDeath.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/CircleOfDeath.png]]
 
-http://anemoi.crabdance.com/images/CloseEncounters.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/CloseEncounters.png]]
 
-http://anemoi.crabdance.com/images/Ents.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Ents.png]]
 
-http://anemoi.crabdance.com/images/fightfightfight.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/fightfightfight.png]]
 
-http://anemoi.crabdance.com/images/Merivale.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Merivale.png]]
 
-http://anemoi.crabdance.com/images/unknown.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/unknown.png]]
 
-http://anemoi.crabdance.com/images/VolcanoHeart.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/VolcanoHeart.png]]
 
-http://anemoi.crabdance.com/images/Witchcraft.png
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Witchcraft.png]]
 
-http://anemoi.crabdance.com/images/XSiW530.jpg
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/XSiW530.jpg]]
