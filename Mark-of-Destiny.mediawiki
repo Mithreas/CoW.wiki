@@ -8,4 +8,4 @@ So if you fight another player in the city's market square, the death will count
 
 The thinking here is that only "story" deaths should count - and people should be free to explore and fight out in the wilds.  (For the same reason, PvM deaths carry very little penalty, but a few clearly advertised plot NPCs can inflict permandeath!).
 
-[[Category: Arelith Mechanics]]
+[[Category:Arelith Mechanics]]
