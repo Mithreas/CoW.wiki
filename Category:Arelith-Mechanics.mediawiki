@@ -1,6 +1,6 @@
 The author of this module was an admin on Arelith for 10 years (and still helps out there in the background), and the Anemoi engine is derived from Arelith's.  This section documents mechanics inherited from Arelith, and any changes made.
 
-*[[:Category:Classes|Class changes]]
+*[[Category:Classes|Class changes]]
 *[[Gifts]]
 *[[Quarters|Quarter and shop system]]
 *[[RP bonus]]
