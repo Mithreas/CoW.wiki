@@ -6,7 +6,7 @@ The author of this module was an admin on Arelith for 10 years (and still helps 
 *[[RP bonus]]
 *[[Spells|Spell changes]]
 *[[State|State - hunger, thirst etc]]
-*[[Deities]]
+*[[Religion|Deities]]
 *[[Console Commands]] - especially [[Investigating|Investigate]]
 *[[Mark of Destiny]]
 *[[Awards|Epic Sacrifice]] and awards
