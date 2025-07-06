@@ -60,7 +60,7 @@ Have any questions? Want to join our little community? Join our [https://discord
 
 {{HeadingBlue|Mechanics Reference}}
 
-*[[Unique Mechanics|Category: Unique Mechanics]]
+*[[Category: Unique Mechanics|Unique Mechanics]]
 ** [[Fixed Level advancement system]]
 ** [[Crafting|Crafting - modified CNR]]
 ** [[Magic Systems]] - arcane and divine
