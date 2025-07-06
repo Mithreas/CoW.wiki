@@ -10,4 +10,4 @@ Mercenaries persist until killed, and will respawn after resets.
 
 This allows a form of PvP that doesn't involve players killing each other - you can murder each other's NPC minions as well.
 
-[[Category:Unique Mechanics]]
+[[Category: Unique Mechanics]]
