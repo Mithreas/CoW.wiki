@@ -26,9 +26,9 @@ Have any questions? Want to join our little community? Join our [https://discord
 **[[Politics]]
 *[[Screenshots]]
 
-
+</div>
 | style="width:25%; border:1px solid #cef2e0; vertical-align:top;" |
-
+<div style="vertical-align: top;">
 {{HeadingBlue|Character Information}}
 * [[Creation|Character Creation]]
 ** [[Sample Builds]]
