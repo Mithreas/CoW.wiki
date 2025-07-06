@@ -144,7 +144,7 @@ You cannot ordinarily mix classes from more than one of the following lists on t
 ==Paths==
 : [[Kensai]]
 : [[Archer]]
-: [http://anemoi.crabdance.com/index.php/Barbarian#Tribesman Tribesman]
+: [Barbarian#Tribesman Tribesman]
 : [[Favoured Soul]]
 : [[Healer]]
 : [http://anemoi.crabdance.com/index.php/Wizard#On_Spellswords Spellsword]
