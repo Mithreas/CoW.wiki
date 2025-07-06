@@ -77,7 +77,7 @@ In gameplay, human quests tend to revolve around the rivalry between the Houses,
 |-
 | House Drannis || House Erenia || House Renerrin 
 |-
-| http://anemoi.crabdance.com/images/Avatar_Drannis.jpg || http://anemoi.crabdance.com/images/Avatar_Erenia.jpg || http://anemoi.crabdance.com/images/Avatar_Renerrin.jpg
+| [[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Avatar_Drannis.jpg]] || [[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Avatar_Erenia.jpg]] || [[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Avatar_Renerrin.jpg]]
 |}
 
 =The Peninsula (Perenor)=
