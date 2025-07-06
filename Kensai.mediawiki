@@ -1,4 +1,4 @@
-[[Category:Classes]]
+[[Category: Classes]]
 
 ==== Kensai Path Features ==== 
 Permanent +2 AC bonus  <br />
