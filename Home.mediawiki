@@ -7,7 +7,7 @@ __NOTOC__
 
 {{HeadingBlue|Welcome to Anemoi}}
 
-![](http://anemoi.crabdance.com/images/Anemoi.png)
+[[http://anemoi.crabdance.com/images/Anemoi.png]]
 
 This is a Neverwinter Nights: Enhanced Edition persistent world with a focus on exploration and discovery, a land of strife and conflict where the things that everybody knows obscure hidden, deeper truths.  It is still very much a work in progress, but there's plenty of content to enjoy.
 
