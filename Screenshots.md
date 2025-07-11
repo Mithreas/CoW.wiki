@@ -19,3 +19,5 @@
 [[https://github.com/Mithreas/CoW/blob/master/wiki/Files/Witchcraft.png]]
 
 [[https://github.com/Mithreas/CoW/blob/master/wiki/Files/XSiW530.jpg]]
+
+[[https://github.com/Mithreas/CoW/blob/master/wiki/Files/RenerrinDistrict.png]]
