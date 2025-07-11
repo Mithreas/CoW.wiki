@@ -1,10 +1,12 @@
-Each faction has an NPC who gives out quests.  Quests can be of 5 types:
+Each faction has an NPC who gives out quests.  Quests can be of 7 types:
 
 * Retrieve item(s). Character must fetch a number of items of the same type.
 * Kill NPC. Character must kill an NPC.
 * Messenger quest. Character must carry an item from the quest giver to another NPC, carry an item from the other NPC to the quest giver, or both.
 * Help NPC. Character must find another NPC and do a quest for them.
 * Patrol areas. Character must visit a number of areas on a patrol.
+* Cull creatures.  Character must kill the specified number of a type of creature.  Sometimes multiple similar types will all count - you will get feedback when you kill one.
+* Uncover agent.  You must interrogate five creatures of the type given in the quest and use Sense Motive to determine which of them is the guilty party... or risk reputation by guessing blindly.  
 
 Many Quest NPCs will only appear when needed for quests.  Some quests are repeatable - they generally offer a lower reward but can be done once per day.  
 
