@@ -93,38 +93,38 @@ When the command requires a CHARNAME, it can also be activated by sending that c
 
 '''ESF: Abjuration:''' 
 
--ward: creates a magical trap on the area which will possibly paralize those who cross it. It lasts 15 minutes. 
+* -ward: creates a magical trap on the area which will possibly paralize those who cross it. It lasts 15 minutes. 
 
--ward teleport: allows to ward an area, preventing all teleportation and scrying to and from it. 
+* -ward teleport: allows to ward an area, preventing all teleportation and scrying to and from it. 
 
 '''ESF: Conjuration:''' 
 
--yoink CHARNAME: brings the character to your location. Can be used once per rest. If the yoink attempt fails, it can be retried after 60 seconds. You cannot yoink someone who is in combat.
+* -yoink CHARNAME: brings the character to your location. Can be used once per rest. If the yoink attempt fails, it can be retried after 60 seconds. You cannot yoink someone who is in combat.
 
 '''ESF: Divination:''' 
 
--scry CHARNAME: spies on the objective through a small cutscene. Costs 5% stamina. Can only be used once every 15 minutes/per rest, whichever is longer. Note also that if you attempt to scry on a character you know, you may see them disguised and learn their true identity. Spies and shapeshifters are encouraged to learn how to protect themselves against magical espionage. 
+* -scry CHARNAME: spies on the objective through a small cutscene. Costs 5% stamina. Can only be used once every 15 minutes/per rest, whichever is longer. Note also that if you attempt to scry on a character you know, you may see them disguised and learn their true identity. Spies and shapeshifters are encouraged to learn how to protect themselves against magical espionage. 
 
 '''ESF: Enchantment:'''
 
-Has no special command effect. 
+* Has no special command effect. 
 
 '''ESF: Evocation:''' 
 
-Has no special command effect. It adds 2 to the CL of all Evocation spells, ''above'' the usual maximum. 
+* Has no special command effect. It adds 2 to the CL of all Evocation spells, ''above'' the usual maximum. 
 
 '''ESF: Ilusion:''' 
 
--project_image CHARNAME: sends an ilusory message to the destinatary. Can be used while Disguised. Once per rest.
+* -project_image CHARNAME: sends an ilusory message to the destinatary. Can be used while Disguised. Once per rest.
 
--project_image: summons a illusory copy of your character. It has all your abilities and equipment, which can make it a strong companion. Use the -a command to speak through it. Much like with Disguise, sufficient spot will allow others to notice if it is the real you. 
+* -project_image: summons a illusory copy of your character. It has all your abilities and equipment, which can make it a strong companion. Use the -a command to speak through it. Much like with Disguise, sufficient spot will allow others to notice if it is the real you. 
 
 '''ESF: Necromancy:''' 
 
-Has no special command effect. A prerrequisite of Mummy Dust, and hence useful for Necromancers. 
+* Has no special command effect. A prerequisite of Mummy Dust, and hence useful for Necromancers. 
 
 '''ESF: Transmutation:'''  
 
--teleport mark: marks an area for teleportation, allowing you to return to that spot.
+* -teleport mark: marks an area for teleportation, allowing you to return to that spot.
 
--teleport: teleports to your mark. Costs 15% stamina. You cannot teleport in the middle of combat.
+* -teleport: teleports to your mark. Costs 15% stamina. You cannot teleport in the middle of combat.
