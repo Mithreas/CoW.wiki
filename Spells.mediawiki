@@ -45,9 +45,8 @@ Only Wizards and Sorcerers get granted additional Spells on taking greater spell
 
 ==Divination==
 
-- [https://nwn.fandom.com/wiki/True_seeing_(spell) True Seeing]: True Sight effect will only last 1 round (Increased to 2 rounds with Spell Focus Divination, 3 rounds with Greater Spell Focus, 5 Rounds with Epic Spell Focus), also grants +15 spot 1 round / CL.
-
-- [https://nwn.fandom.com/wiki/feeblemind Feeblemind] - removed save.  Now drains all 3 mental stats.  If the target fails an opposed Concentration/Spellcraft check, they get a x1.25 increase to the cost of all stamina abilities and spells for the duration of the spell.  Removed stacking of stat drains [though the stamina tax will stack].
+* [https://nwn.fandom.com/wiki/True_seeing_(spell) True Seeing]: True Sight effect will only last 1 round (Increased to 2 rounds with Spell Focus Divination, 3 rounds with Greater Spell Focus, 5 Rounds with Epic Spell Focus), also grants +15 spot 1 round / CL.
+* [https://nwn.fandom.com/wiki/feeblemind Feeblemind] - removed save.  Now drains all 3 mental stats.  If the target fails an opposed Concentration/Spellcraft check, they get a x1.25 increase to the cost of all stamina abilities and spells for the duration of the spell.  Removed stacking of stat drains [though the stamina tax will stack].
 
 ==Enchantment==
 
