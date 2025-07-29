@@ -68,33 +68,23 @@ Only Wizards and Sorcerers get granted additional Spells on taking greater spell
 
 ==Illusion==
 
-- Displacement: Now lasts turns per caster level.
-
-- Phantasmal Killer: Phantasmal Killer inflicts fear on a target for 1 round / CL on a failed will save (on top of the default damage). A target that fails their fortitude save still dies. 
+* Displacement: Now lasts turns per caster level.
+* Phantasmal Killer: Phantasmal Killer inflicts fear on a target for 1 round / CL on a failed will save (on top of the default damage). A target that fails their fortitude save still dies. 
 
 ==Necromancy==
 
-- Undead summoning (Cleric and Wizard spells plus Pale Master abilities): summon varies by your Undead Caster Level (UCL).  This is the sum of your levels in Cleric, Wizard, Favoured Soul, and Sorcerer, plus your caster level bonus for [[Magic_Systems#Divine_magic_and_faith|Piety]] (if you are majority Cleric/FS) or [[Magic_Systems#Pacts_and_Attunement|Attunement]] (if you are not) plus double your levels in Pale Master, plus 5 if you know the Mummy Dust spell. There are 4 tiers of summons; tier 2 unlocks at UCL 10, tier 3 at 20 and tier 4 at 30.
-
-- Ray of Enfeeblement - removed save. Drains stamina equal to str loss. Effects do not stack (new castings will remove previous spell effects on the same target).  Immunity against ability drain will protect against the stamina drain too.
-
-- Enervation - removed save.  Added str/dex/con drains equal to the levels removed.  Made non stacking [but will stack with other spell effects, e.g. the strength drain will stack with Ray of Enfeeblement].  Negative level protection will protect against all effects.
-
-- Circle of Death - now steals 1d6 stamina from every creature in the area of effect, even if they are >8 hit dice.
-
-- Contagion (including BG version) - no saving throw to apply disease.  Diseases still trigger fortitude saves as normal.
+* Undead summoning (Cleric and Wizard spells plus Pale Master abilities): summon varies by your Undead Caster Level (UCL).  This is the sum of your levels in Cleric, Wizard, Favoured Soul, and Sorcerer, plus your caster level bonus for [[Magic_Systems#Divine_magic_and_faith|Piety]] (if you are majority Cleric/FS) or [[Magic_Systems#Pacts_and_Attunement|Attunement]] (if you are not) plus double your levels in Pale Master, plus 5 if you know the Mummy Dust spell. There are 4 tiers of summons; tier 2 unlocks at UCL 10, tier 3 at 20 and tier 4 at 30.
+* Ray of Enfeeblement - removed save. Drains stamina equal to str loss. Effects do not stack (new castings will remove previous spell effects on the same target).  Immunity against ability drain will protect against the stamina drain too.
+* Enervation - removed save.  Added str/dex/con drains equal to the levels removed.  Made non stacking [but will stack with other spell effects, e.g. the strength drain will stack with Ray of Enfeeblement].  Negative level protection will protect against all effects.
+* Circle of Death - now steals 1d6 stamina from every creature in the area of effect, even if they are >8 hit dice.
+* Contagion (including BG version) - no saving throw to apply disease.  Diseases still trigger fortitude saves as normal.
 
 ==Transmutation==
 
-- Zoo Spells: Changed to add a flat +4. GSF and ESF Transmutation will still add a +1 each.
-
-- Entangle - if you are immune to entanglement, the 5 point stamina drain won't happen any more.
-
-- Slow - removed save.
-
-- Bestow Curse - removed saving throw.
-
-
+* Zoo Spells: Changed to add a flat +4. GSF and ESF Transmutation will still add a +1 each.
+* Entangle - if you are immune to entanglement, the 5 point stamina drain won't happen any more.
+* Slow - removed save.
+* Bestow Curse - removed saving throw.
 
 = Epic Spells =
 
